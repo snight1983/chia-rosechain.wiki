@@ -12,6 +12,17 @@ eg， My 'Pool Contract Address' xcr1lh5k8uvqxvtdutauxpust8d4fycl4h7r27tqvmhz2ek
 ![](https://github.com/snight1983/chia-rosechain/blob/main/pic/2.1.png)
 ![](https://github.com/snight1983/chia-rosechain/blob/main/pic/2.2.png)
 
+### 3. 在 pool 分页 点击 +ADD A PlOT NFT,将拷贝的 "key or address" 黏贴到如图指定位置,如果此时想加入矿池子，则选择Connect to pool。点击CREATE ，然后就等待它成功创建吧。In the pool tab, click +ADD A PlOT NFT, and paste the copied "key or address" to the specified location as shown in the figure. If you want to join the mining pool at this time, select Connect to pool. Click CREATE, and then wait for it to be successfully created. 
+![](https://github.com/snight1983/chia-rosechain/blob/main/pic/3.jpg)
+
+
+
+4. 如果成功接入矿池运行一段时间，则显示如下图。If it is successfully connected to the mining pool to run for a period of time, the following figure will be displayed. 
+![](https://github.com/snight1983/chia-rosechain/blob/main/pic/4.1.png)
+
+![](https://github.com/snight1983/chia-rosechain/blob/main/pic/4.2.png)
+
+
 
 
 
