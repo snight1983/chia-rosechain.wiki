@@ -32,9 +32,10 @@ eg， My 'Pool Contract Address' xcr1lh5k8uvqxvtdutauxpust8d4fycl4h7r27tqvmhz2ek
 ### 5. 如果你喜欢solo 可以直接选择安装 或者编译 solo版本。If you like solo, you can directly choose to install or compile the solo version. 
 
 
-### 6.  Rose的解决方案，具备矿工打包欺骗漏洞，没法直接防御多挖。这可以通过矿池P2P方式防御，考虑Rose只是个娱乐项目，先不防御，大家开开心心玩耍就好。
-###     Rose 的矿池相对Chia，增加了白名单限制，具体见代码，如果您有一群要好的矿工小伙伴，可以自己联合起来建立个小矿池，大家联合种植吧。Rose's solution has vulnerabilities in miner packaging to deceive, and cannot directly defend against multi-mining. This can be defended by the P2P method of the mining pool. Considering Rose is just an entertainment project, don't defend it first, just play happily.
-###      Compared with Chia, Rose’s mining pool has increased the whitelist restriction. See the code for details. If you have a group of good miners, you can join together to build a small mining pool. Let’s plant it together. 
+### 6.  Rose的解决方案，具备矿工打包欺骗漏洞，没法直接防御多挖。这可以通过矿池P2P方式防御，考虑Rose只是个娱乐项目，先不防御，大家开开心心玩耍就好。vulnerabilities in miner packaging to deceive, and cannot directly defend against multi-mining. This can be defended by the P2P method of the mining pool. Considering Rose is just an entertainment project, don't defend it first, just play happily.
+
+
+### 7.Rose 的矿池相对Chia，增加了白名单限制，具体见代码，如果您有一群要好的矿工小伙伴，可以自己联合起来建立个小矿池，大家联合种植吧。Rose's solution has Compared with Chia, Rose’s mining pool has increased the whitelist restriction. See the code for details. If you have a group of good miners, you can join together to build a small mining pool. Let’s plant it together. 
 
 
 
